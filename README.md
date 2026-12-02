@@ -14,11 +14,11 @@ x install kuttl
 
 ## Code insight
 
-Total: **13,938** lines of code across **276** files in the top 5 languages.
+Total: **14,018** lines of code across **277** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 10,686 | 1,006 | 1,605 | 94 |
+| Go | 10,766 | 1,010 | 1,614 | 95 |
 | Yaml | 2,884 | 17 | 4 | 168 |
 | Sh | 201 | 46 | 54 | 8 |
 | Makefile | 134 | 38 | 39 | 4 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.29.0` (2026-11-19)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 829 · **Forks**: 107 · **Open issues**: 270 · **Contributors**: 61
+- **Stars**: 829 · **Forks**: 107 · **Open issues**: 270 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 402 · **Open PRs**: 11 · **Closed issues**: 154 · **Open issues**: 116 · **Commits**: 435
+- **Releases**: 39 · **Merged PRs**: 406 · **Open PRs**: 9 · **Closed issues**: 156 · **Open issues**: 114 · **Commits**: 437
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 8 | 3 | 0 | 2 | 8 |
-| last60d | 2026-10-02 | 2 | 17 | 3 | 0 | 2 | 15 |
-| 90d | 2026-09-02 | 3 | 28 | 3 | 2 | 2 | 30 |
-| last180d | 2026-06-04 | 3 | 48 | 4 | 3 | 2 | 50 |
-| 360d | 2025-12-06 | 5 | 75 | 4 | 4 | 2 | 78 |
-| last720d | 2024-12-11 | 9 | 117 | 5 | 9 | 5 | 139 |
+| 30d | 2026-11-02 | 1 | 9 | 1 | 0 | 2 | 10 |
+| last60d | 2026-10-03 | 2 | 19 | 1 | 0 | 2 | 17 |
+| 90d | 2026-09-03 | 3 | 30 | 1 | 2 | 2 | 32 |
+| last180d | 2026-06-05 | 3 | 51 | 2 | 3 | 2 | 52 |
+| 360d | 2025-12-07 | 5 | 78 | 2 | 4 | 2 | 80 |
+| last720d | 2024-12-12 | 9 | 120 | 3 | 9 | 5 | 141 |
 
 ## Release assets
 
@@ -86,6 +86,16 @@ Lowest-scoring checks:
 | [kuttl_0.29.0_linux_s390x.tar.gz](https://github.com/kudobuilder/kuttl/releases/download/v0.29.0/kuttl_0.29.0_linux_s390x.tar.gz) | 14.8 MiB | `native/unknown` |
 | [kuttl_0.29.0_linux_x86_64.tar.gz](https://github.com/kudobuilder/kuttl/releases/download/v0.29.0/kuttl_0.29.0_linux_x86_64.tar.gz) | 15.5 MiB | `native/linux/x64` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/kuttl). **2** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.29.0` | ✅ latest |
+| Nix unstable | `0.28.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.29.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kuttl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kuttl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +105,4 @@ Install metadata for kuttl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:30:31Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:30:36Z._
