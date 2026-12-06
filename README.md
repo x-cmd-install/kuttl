@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 9 | 1 | 0 | 2 | 10 |
-| last60d | 2026-10-06 | 2 | 16 | 1 | 0 | 2 | 17 |
-| 90d | 2026-09-06 | 3 | 30 | 1 | 2 | 2 | 32 |
-| last180d | 2026-06-08 | 3 | 51 | 2 | 3 | 2 | 52 |
-| 360d | 2025-12-10 | 5 | 77 | 2 | 4 | 2 | 80 |
-| last720d | 2024-12-15 | 9 | 120 | 3 | 9 | 5 | 141 |
+| 30d | 2026-11-06 | 1 | 9 | 1 | 0 | 2 | 8 |
+| last60d | 2026-10-07 | 2 | 16 | 1 | 0 | 2 | 16 |
+| 90d | 2026-09-07 | 3 | 28 | 1 | 2 | 2 | 30 |
+| last180d | 2026-06-09 | 3 | 51 | 2 | 3 | 2 | 52 |
+| 360d | 2025-12-11 | 5 | 77 | 2 | 4 | 2 | 79 |
+| last720d | 2024-12-16 | 9 | 119 | 3 | 9 | 5 | 141 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for kuttl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:29:41Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:16:06Z._
