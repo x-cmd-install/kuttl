@@ -24,16 +24,6 @@ Total: **14,018** lines of code across **277** files in the top 5 languages.
 | Makefile | 134 | 38 | 39 | 4 |
 | Dockerfile | 33 | 21 | 14 | 2 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.8 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/kudobuilder/kuttl>
@@ -51,18 +41,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 406 · **Open PRs**: 9 · **Closed issues**: 156 · **Open issues**: 114 · **Commits**: 437
+- **Releases**: 39 · **Merged PRs**: 406 · **Open PRs**: 10 · **Closed issues**: 156 · **Open issues**: 114 · **Commits**: 437
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 8 | 1 | 0 | 2 | 8 |
-| last60d | 2026-10-10 | 2 | 16 | 1 | 0 | 2 | 16 |
-| 90d | 2026-09-10 | 3 | 28 | 1 | 2 | 2 | 30 |
-| last180d | 2026-06-12 | 3 | 51 | 2 | 3 | 2 | 52 |
-| 360d | 2025-12-14 | 5 | 77 | 2 | 4 | 2 | 79 |
-| last720d | 2024-12-19 | 9 | 117 | 3 | 9 | 5 | 137 |
+| 30d | 2026-11-10 | 1 | 8 | 2 | 0 | 2 | 8 |
+| last60d | 2026-10-11 | 2 | 16 | 2 | 0 | 2 | 16 |
+| 90d | 2026-09-11 | 3 | 28 | 2 | 2 | 2 | 30 |
+| last180d | 2026-06-13 | 3 | 51 | 3 | 3 | 2 | 52 |
+| 360d | 2025-12-15 | 5 | 76 | 3 | 4 | 2 | 79 |
+| last720d | 2024-12-20 | 9 | 117 | 4 | 9 | 5 | 137 |
 
 ## Release assets
 
@@ -86,16 +76,6 @@ Lowest-scoring checks:
 | [kuttl_0.29.0_linux_s390x.tar.gz](https://github.com/kudobuilder/kuttl/releases/download/v0.29.0/kuttl_0.29.0_linux_s390x.tar.gz) | 14.8 MiB | `native/unknown` |
 | [kuttl_0.29.0_linux_x86_64.tar.gz](https://github.com/kudobuilder/kuttl/releases/download/v0.29.0/kuttl_0.29.0_linux_x86_64.tar.gz) | 15.5 MiB | `native/linux/x64` |
 
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/kuttl). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.29.0` | ✅ latest |
-| Nix unstable | `0.28.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.29.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for kuttl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kuttl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +85,4 @@ Install metadata for kuttl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:21:25Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:22:54Z._
