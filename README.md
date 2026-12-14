@@ -32,27 +32,27 @@ Total: **14,018** lines of code across **277** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.29.0` (2026-11-19)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-14
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 828 · **Forks**: 106 · **Open issues**: 270 · **Contributors**: 64
+- **Stars**: 828 · **Forks**: 106 · **Open issues**: 270 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 406 · **Open PRs**: 10 · **Closed issues**: 156 · **Open issues**: 114 · **Commits**: 437
+- **Releases**: 39 · **Merged PRs**: 408 · **Open PRs**: 10 · **Closed issues**: 156 · **Open issues**: 114 · **Commits**: 439
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 8 | 2 | 0 | 2 | 6 |
-| last60d | 2026-10-14 | 2 | 14 | 2 | 0 | 2 | 11 |
-| 90d | 2026-09-14 | 3 | 28 | 2 | 2 | 2 | 30 |
-| last180d | 2026-06-16 | 3 | 50 | 3 | 3 | 2 | 47 |
-| 360d | 2025-12-18 | 5 | 76 | 3 | 4 | 2 | 78 |
-| last720d | 2024-12-23 | 9 | 116 | 4 | 9 | 5 | 137 |
+| 30d | 2026-11-14 | 1 | 9 | 2 | 0 | 2 | 8 |
+| last60d | 2026-10-15 | 2 | 16 | 2 | 0 | 2 | 13 |
+| 90d | 2026-09-15 | 3 | 30 | 2 | 2 | 2 | 32 |
+| last180d | 2026-06-17 | 3 | 52 | 3 | 3 | 2 | 49 |
+| 360d | 2025-12-19 | 5 | 77 | 3 | 4 | 2 | 80 |
+| last720d | 2024-12-24 | 9 | 118 | 4 | 9 | 5 | 139 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for kuttl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:11:44Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:52:59Z._
