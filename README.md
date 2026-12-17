@@ -24,6 +24,16 @@ Total: **14,018** lines of code across **277** files in the top 5 languages.
 | Makefile | 134 | 38 | 39 | 4 |
 | Dockerfile | 33 | 21 | 14 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.8 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/kudobuilder/kuttl>
@@ -47,12 +57,12 @@ Total: **14,018** lines of code across **277** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 9 | 2 | 0 | 2 | 8 |
-| last60d | 2026-10-17 | 2 | 15 | 2 | 0 | 2 | 13 |
-| 90d | 2026-09-17 | 3 | 30 | 2 | 2 | 2 | 32 |
-| last180d | 2026-06-19 | 3 | 51 | 3 | 3 | 2 | 49 |
-| 360d | 2025-12-21 | 5 | 77 | 3 | 4 | 2 | 80 |
-| last720d | 2024-12-26 | 9 | 118 | 4 | 9 | 5 | 139 |
+| 30d | 2026-11-17 | 1 | 9 | 2 | 0 | 2 | 8 |
+| last60d | 2026-10-18 | 2 | 14 | 2 | 0 | 2 | 13 |
+| 90d | 2026-09-18 | 3 | 30 | 2 | 2 | 2 | 32 |
+| last180d | 2026-06-20 | 3 | 51 | 3 | 3 | 2 | 49 |
+| 360d | 2025-12-22 | 5 | 76 | 3 | 4 | 2 | 80 |
+| last720d | 2024-12-27 | 9 | 118 | 4 | 9 | 5 | 139 |
 
 ## Release assets
 
@@ -85,4 +95,4 @@ Install metadata for kuttl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:35:21Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:51:49Z._
