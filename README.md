@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 408 · **Open PRs**: 10 · **Closed issues**: 156 · **Open issues**: 114 · **Commits**: 439
+- **Releases**: 39 · **Merged PRs**: 408 · **Open PRs**: 12 · **Closed issues**: 156 · **Open issues**: 114 · **Commits**: 439
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 8 | 2 | 0 | 2 | 5 |
-| last60d | 2026-10-21 | 2 | 13 | 2 | 0 | 2 | 13 |
-| 90d | 2026-09-21 | 3 | 25 | 2 | 2 | 2 | 24 |
-| last180d | 2026-06-23 | 3 | 48 | 3 | 3 | 2 | 49 |
-| 360d | 2025-12-25 | 5 | 76 | 3 | 4 | 2 | 79 |
-| last720d | 2024-12-30 | 9 | 118 | 4 | 9 | 5 | 139 |
+| 30d | 2026-11-21 | 0 | 8 | 4 | 0 | 2 | 5 |
+| last60d | 2026-10-22 | 2 | 13 | 4 | 0 | 2 | 13 |
+| 90d | 2026-09-22 | 3 | 24 | 4 | 2 | 2 | 24 |
+| last180d | 2026-06-24 | 3 | 48 | 5 | 3 | 2 | 49 |
+| 360d | 2025-12-26 | 5 | 76 | 5 | 4 | 2 | 79 |
+| last720d | 2024-12-31 | 9 | 118 | 6 | 9 | 5 | 139 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for kuttl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:46:35Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:17:48Z._
