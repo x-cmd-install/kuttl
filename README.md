@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 6 | 5 | 0 | 2 | 5 |
-| last60d | 2026-10-24 | 1 | 13 | 5 | 0 | 2 | 13 |
-| 90d | 2026-09-24 | 2 | 23 | 5 | 1 | 2 | 24 |
-| last180d | 2026-06-26 | 3 | 48 | 6 | 3 | 2 | 49 |
-| 360d | 2025-12-28 | 5 | 76 | 6 | 4 | 2 | 79 |
-| last720d | 2025-01-02 | 9 | 118 | 7 | 9 | 5 | 139 |
+| 30d | 2026-11-24 | 0 | 6 | 5 | 0 | 0 | 5 |
+| last60d | 2026-10-25 | 1 | 13 | 5 | 0 | 2 | 13 |
+| 90d | 2026-09-25 | 2 | 23 | 5 | 0 | 2 | 24 |
+| last180d | 2026-06-27 | 3 | 48 | 6 | 3 | 2 | 49 |
+| 360d | 2025-12-29 | 5 | 76 | 6 | 4 | 2 | 79 |
+| last720d | 2025-01-03 | 9 | 118 | 7 | 9 | 5 | 138 |
 
 ## Release assets
 
@@ -86,6 +86,16 @@ Lowest-scoring checks:
 | [kuttl_0.29.0_linux_s390x.tar.gz](https://github.com/kudobuilder/kuttl/releases/download/v0.29.0/kuttl_0.29.0_linux_s390x.tar.gz) | 14.8 MiB | `native/unknown` |
 | [kuttl_0.29.0_linux_x86_64.tar.gz](https://github.com/kudobuilder/kuttl/releases/download/v0.29.0/kuttl_0.29.0_linux_x86_64.tar.gz) | 15.5 MiB | `native/linux/x64` |
 
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/kuttl). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.29.0` | ✅ latest |
+| Nix unstable | `0.28.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.29.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kuttl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kuttl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +105,4 @@ Install metadata for kuttl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:49:48Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:53:18Z._
