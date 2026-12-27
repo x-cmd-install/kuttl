@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 829 · **Forks**: 107 · **Open issues**: 270 · **Contributors**: 63
+- **Stars**: 829 · **Forks**: 108 · **Open issues**: 270 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 408 · **Open PRs**: 13 · **Closed issues**: 156 · **Open issues**: 114 · **Commits**: 439
+- **Releases**: 39 · **Merged PRs**: 408 · **Open PRs**: 14 · **Closed issues**: 156 · **Open issues**: 114 · **Commits**: 439
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 4 | 4 | 0 | 0 | 5 |
-| last60d | 2026-10-27 | 1 | 13 | 5 | 0 | 2 | 13 |
-| 90d | 2026-09-27 | 2 | 23 | 5 | 0 | 2 | 24 |
-| last180d | 2026-06-29 | 3 | 48 | 6 | 3 | 2 | 49 |
-| 360d | 2025-12-31 | 5 | 76 | 6 | 4 | 2 | 79 |
-| last720d | 2025-01-05 | 9 | 118 | 7 | 9 | 5 | 138 |
+| 30d | 2026-11-27 | 0 | 3 | 5 | 0 | 0 | 2 |
+| last60d | 2026-10-28 | 1 | 13 | 6 | 0 | 2 | 12 |
+| 90d | 2026-09-28 | 2 | 21 | 6 | 0 | 2 | 22 |
+| last180d | 2026-06-30 | 3 | 48 | 7 | 3 | 2 | 47 |
+| 360d | 2026-01-01 | 5 | 76 | 7 | 4 | 2 | 76 |
+| last720d | 2025-01-06 | 9 | 117 | 8 | 9 | 5 | 138 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for kuttl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:39:45Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:30:34Z._
